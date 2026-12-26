@@ -134,7 +134,7 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
 
 ### Diagnósticos
 
-- **Check-up:** confere peças, discos, segurança, quedas e atualizações. É só leitura: uma correção só acontece depois que você confirma.
+- **Check-up:** confere peças, discos, segurança, quedas e atualizações. Em notebooks, mostra também quanto da carga de fábrica a bateria ainda guarda. É só leitura: uma correção só acontece depois que você confirma.
 - **Teste por peça:** processador, memória, placa de vídeo, placa-mãe, discos, rede, monitor e Windows.
 - **Consertos rápidos:** 20 consertos para som, impressora, ícones, barra de tarefas, Bluetooth, internet, Windows Update e outros.
 - **Antes de formatar:** guarda em uma pasta os drivers, as redes Wi-Fi e a lista de programas.
