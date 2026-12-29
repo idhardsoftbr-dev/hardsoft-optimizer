@@ -15,38 +15,94 @@
 
 <p align="center">
   <a href="#one-click">One-Click</a> ·
+  <a href="#comparar-peças-e-planejar-o-upgrade">Comparar peças</a> ·
   <a href="#o-que-ele-faz">O que ele faz</a> ·
+  <a href="#acessibilidade">Acessibilidade</a> ·
   <a href="#baixar-e-instalar">Baixar e instalar</a> ·
   <a href="#privacidade-e-internet">Privacidade</a> ·
   <a href="#perguntas-frequentes">Perguntas</a> ·
   <a href="https://github.com/idhardsoftbr-dev/hardsoft-optimizer/releases">Novidades</a>
 </p>
 
-O HardSoft Optimizer mostra como está cada peça do seu computador, limpa o que sobra e ajusta o Windows para jogos e para o dia a dia. É em português, sem conta, sem anúncios e sem telemetria.
+O HardSoft Optimizer dá uma nota para o seu computador, limpa o que sobra, ajusta o Windows para jogos e para o dia a dia e mostra qual peça vale trocar. É em português, sem conta, sem anúncios e sem telemetria.
 
 Cada ajuste guarda o valor que estava lá antes, confere se a mudança valeu e pode ser desfeito.
 
 <p align="center">
-  <img src="imagens/abertura.webp" width="100%" alt="Tela inicial: o gabinete em 3D abre e mostra processador, placa-mãe, placa de vídeo, memória e armazenamento com as leituras do momento.">
+  <img src="imagens/abertura.webp" width="100%" alt="Abertura do aplicativo: com um clique, o gabinete em 3D abre, a imagem entra nele e o painel do computador aparece.">
 </p>
 
-<p align="center"><sub>A tela inicial abre o gabinete e mostra cada peça ao vivo. As imagens desta página usam um computador de exemplo.</sub></p>
+<p align="center"><sub>Um clique abre o gabinete, e o painel do computador sai de dentro dele. As imagens desta página usam um computador de exemplo.</sub></p>
+
+## O painel
+
+A tela Início mostra a nota do computador, o uso do processador e da placa de vídeo nos últimos minutos, as leituras de cada peça, o espaço dos discos e a limpeza. **Ver PC 3D** troca o painel pelo gabinete com as peças ao vivo.
+
+<table>
+  <tr>
+    <td width="50%"><img src="imagens/inicio.webp" alt="Tela Início, com a nota 75 de 100, o gráfico de uso, as leituras das peças, o espaço em disco e a limpeza."></td>
+    <td width="50%"><img src="imagens/computador-3d.webp" alt="Computador em 3D, com o gabinete aberto e as leituras ligadas a cada peça."></td>
+  </tr>
+  <tr>
+    <td><b>Início.</b> O computador inteiro em uma tela.</td>
+    <td><b>Ver PC 3D.</b> Cada leitura aponta para a sua peça.</td>
+  </tr>
+  <tr>
+    <td><img src="imagens/menu.webp" alt="Menu Meu PC aberto sobre a tela Início, com oito páginas e uma linha de explicação em cada uma."></td>
+    <td><img src="imagens/inicio-claro.webp" alt="Tela Início no tema claro."></td>
+  </tr>
+  <tr>
+    <td><b>Menu.</b> Sete categorias no topo, que abrem ao passar o mouse.</td>
+    <td><b>Tema claro.</b> Ou escuro, ou o mesmo do Windows.</td>
+  </tr>
+</table>
+
+A busca (Ctrl + K) encontra pelo nome as páginas, os ajustes, os consertos e os programas. O mesmo botão abre e fecha. Quem prefere o visual anterior escolhe **Padrão** em **Configurações**, com as mesmas funções.
 
 ## One-Click
 
-Um clique limpa os arquivos que o Windows e os programas recriam sozinhos e libera memória, sem fechar nenhum programa. No fim, um cartão mostra quanto saiu de cada lugar.
+Um clique limpa os arquivos que o Windows e os programas recriam sozinhos e libera memória, sem fechar nenhum programa. No fim, um cartão mostra quanto saiu de cada lugar e quanto a nota subiu.
 
 <p align="center">
-  <img src="imagens/one-click.gif" width="100%" alt="O One-Click em ação: procura, limpa, libera memória, confere e termina com o cartão Computador otimizado, que mostra 2,8 GB liberados no disco e 1,9 GB de RAM a mais.">
+  <img src="imagens/one-click.gif" width="100%" alt="O One-Click em ação: procura, limpa, libera memória, confere e termina com o cartão Computador otimizado, que mostra 2,8 GB liberados no disco e 1,9 GB de RAM a mais. A nota vai de 75 para 81.">
 </p>
 
 Documentos, senhas, saves e downloads nunca entram. A Lixeira e os downloads do Windows Update só entram se você marcar.
 
+### A nota do PC
+
+Vai de 0 a 100 e conta programas na inicialização, aplicativos em segundo plano, memória, espaço no disco, arquivos temporários, aplicativos que você não abre há mais de 90 dias, avisos do check-up e tempo sem reiniciar. O que mais pesa vem primeiro, com um botão que leva para onde se resolve.
+
+## Comparar peças e planejar o upgrade
+
+- **Comparar peças:** placas de vídeo, processadores, PC inteiro, memória RAM e armazenamento, lado a lado. São 137 placas de vídeo e 285 processadores com estimativa para jogos, além de modelos de notebook e de trabalho.
+- **Ficha da peça:** arquitetura, memória, recursos, fonte sugerida, gasto de energia, encaixe e modelos que rendem parecido.
+- **Sugestão de upgrade:** mostra qual peça segura o computador, o que vale trocar, em quanto tempo e quanto custa. Você escolhe a resolução e quanto quer gastar.
+
+<table>
+  <tr>
+    <td width="50%"><img src="imagens/comparar.webp" alt="Página Comparar peças, com a GeForce RTX 3060 e a GeForce RTX 5060 Ti lado a lado."></td>
+    <td width="50%"><img src="imagens/upgrade.webp" alt="Página Sugestão de upgrade: um Ryzen 5 3600 está segurando uma GeForce RTX 4070, com a nota de cada peça e o que vale trocar."></td>
+  </tr>
+  <tr>
+    <td><b>Comparar peças.</b> Quanto uma rende a mais que a outra.</td>
+    <td><b>Sugestão de upgrade.</b> O que trocar primeiro, e por quê.</td>
+  </tr>
+  <tr>
+    <td><img src="imagens/ficha.webp" alt="Ficha do Ryzen 7 9800X3D, com desempenho, recursos e preço de referência."></td>
+    <td><img src="imagens/nota.webp" alt="Página One-Click, com a nota 75 de 100 e a lista do que pesa."></td>
+  </tr>
+  <tr>
+    <td><b>Ficha da peça.</b> Abre ao lado, sem sair da página.</td>
+    <td><b>Nota do PC.</b> Cada ponto perdido, explicado.</td>
+  </tr>
+</table>
+
+Os números de jogos são estimativas feitas pelas especificações, com margem de uns 10%. Os de trabalho 3D são medianas do [Blender Open Data](https://opendata.blender.org). Os preços são de referência, de dezembro de 2026: confira antes de comprar.
+
 ## O que ele faz
 
-A busca (Ctrl + F) encontra pelo nome as páginas, os ajustes, os consertos e os programas.
-
-### Especificações
+### Meu PC
 
 Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, uso, velocidade e consumo ao vivo. A saúde dos discos vem dos registros que eles mesmos guardam (SMART e NVMe), com o que fazer em cada caso.
 
@@ -88,7 +144,7 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
   </tr>
 </table>
 
-### Otimização
+### Desempenho
 
 - **CPU:** plano de energia, boost e núcleos. Também dá para escolher a prioridade e os núcleos de cada programa.
 - **Placa de vídeo:** em placas NVIDIA, as opções do driver para todos os jogos ou para um só. Em placas Radeon, Anti-Lag, limite de FPS e o que mais o driver oferecer. Nas outras, os ajustes de vídeo do Windows.
@@ -120,6 +176,7 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
 - **Gravação de tela:** a tela inteira ou só o jogo, a 30 ou 60 fps, com o som do computador. O microfone nunca é gravado, e o vídeo fica no seu PC.
 - **Análise do jogo:** acompanha a partida e mostra o que mais pesou.
 - **Biblioteca:** os jogos da Steam, da Epic Games e os que você adicionar.
+- **Iluminação RGB:** a cor de cada dispositivo, pelo OpenRGB.
 
 <table>
   <tr>
@@ -132,7 +189,7 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
   </tr>
 </table>
 
-### Diagnósticos
+### Manutenção
 
 - **Check-up:** confere peças, discos, segurança, quedas e atualizações. Em notebooks, mostra também quanto da carga de fábrica a bateria ainda guarda. É só leitura: uma correção só acontece depois que você confirma.
 - **Teste por peça:** processador, memória, placa de vídeo, placa-mãe, discos, rede, monitor e Windows.
@@ -147,6 +204,20 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
   <tr>
     <td><b>Check-up.</b> O que pede atenção vem primeiro, com o que fazer.</td>
     <td><b>Teste por peça.</b> Etapa, andamento e leituras ao vivo.</td>
+  </tr>
+</table>
+
+- **Drivers:** procura no Windows Update e nos sites de NVIDIA, AMD, Intel, Realtek, Dell, Lenovo e ASUS, conforme as peças do computador. Os arquivos vêm do site oficial. A BIOS é só consultada, nunca instalada.
+- **Programas:** atualiza os que você tem e instala outros a partir de uma lista com 291 opções em 14 categorias, pelo winget, da Microsoft.
+
+<table>
+  <tr>
+    <td width="50%"><img src="imagens/drivers.webp" alt="Página Drivers e BIOS, com quatro atualizações encontradas."></td>
+    <td width="50%"><img src="imagens/programas.webp" alt="Página Programas, aba Instalar, com as categorias e três programas marcados."></td>
+  </tr>
+  <tr>
+    <td><b>Drivers.</b> A versão instalada e a disponível, lado a lado.</td>
+    <td><b>Programas.</b> Marque vários e o app instala um depois do outro.</td>
   </tr>
 </table>
 
@@ -167,27 +238,10 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
   </tr>
 </table>
 
-### Atualizações
-
-- **Drivers:** procura no Windows Update e nos sites de NVIDIA, AMD, Intel, Realtek, Dell, Lenovo e ASUS, conforme as peças do computador. Os arquivos vêm do site oficial. A BIOS é só consultada, nunca instalada.
-- **Programas:** atualiza os que você tem e instala outros a partir de uma lista com 191 opções em 14 categorias, pelo winget, da Microsoft.
-
-<table>
-  <tr>
-    <td width="50%"><img src="imagens/drivers.webp" alt="Página Drivers e BIOS, com quatro atualizações encontradas."></td>
-    <td width="50%"><img src="imagens/programas.webp" alt="Página Programas, aba Instalar, com as categorias e três programas marcados."></td>
-  </tr>
-  <tr>
-    <td><b>Drivers.</b> A versão instalada e a disponível, lado a lado.</td>
-    <td><b>Programas.</b> Marque vários e o app instala um depois do outro.</td>
-  </tr>
-</table>
-
-### Perfis, histórico e iluminação
+### Perfis e histórico
 
 - **Perfis:** Máximo desempenho, Baixa latência, Melhor qualidade e Silencioso e econômico. A lista do que muda aparece antes de aplicar, e o perfil Padrão devolve o que eles mudaram.
 - **Histórico:** o que foi feito e quando.
-- **Iluminação RGB:** a cor de cada dispositivo, pelo OpenRGB.
 
 <table>
   <tr>
@@ -205,16 +259,8 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
 <br>
 <table>
   <tr>
-    <td width="50%"><img src="imagens/inicio.webp" alt="Tela inicial com o menu aberto."></td>
-    <td width="50%"><img src="imagens/resumo-claro.webp" alt="Resumo do computador no tema claro."></td>
-  </tr>
-  <tr>
-    <td>Tela inicial, com o menu aberto.</td>
-    <td>Resumo do computador, no tema claro.</td>
-  </tr>
-  <tr>
-    <td><img src="imagens/ram.webp" alt="Página Limpeza de RAM, com o resultado da última limpeza."></td>
-    <td><img src="imagens/consertos.webp" alt="Página Consertos rápidos, com som, impressora, ícones, barra, relógio e busca."></td>
+    <td width="50%"><img src="imagens/ram.webp" alt="Página Limpeza de RAM, com o resultado da última limpeza."></td>
+    <td width="50%"><img src="imagens/consertos.webp" alt="Página Consertos rápidos, com som, impressora, ícones, barra, relógio e busca."></td>
   </tr>
   <tr>
     <td>Limpeza de RAM.</td>
@@ -231,9 +277,23 @@ Processador, memória, placa-mãe, placa de vídeo e discos, com temperatura, us
 </table>
 </details>
 
+## Acessibilidade
+
+- **Tamanho:** letras, botões e desenhos de 100% a 200%, com Ctrl e + ou −.
+- **Cores e letras:** alto contraste, negrito, mais espaço entre as letras e cores para daltonismo, sempre com sinais além da cor.
+- **Leitor de tela:** o Narrador e outros leitores leem os botões e os textos de todas as páginas.
+- **Teclado:** Tab, setas, F6, Page Up e Page Down andam pelas páginas, com contorno forte no item escolhido.
+- **Menos movimento:** desliga as animações.
+
+São sete conjuntos prontos, ou um ajuste de cada vez. F1 abre a página.
+
+<p align="center">
+  <img src="imagens/acessibilidade.webp" width="75%" alt="Página Acessibilidade, com os conjuntos Padrão, Letras maiores, Baixa visão, Daltonismo, Menos movimento, Leitura fácil e Só teclado.">
+</p>
+
 ## Dá para voltar atrás
 
-Desfaça um ajuste na própria página ou todos de uma vez em **Info e reset > Resetar ajustes**. Se você ou outro programa mudou o valor depois, ele é mantido e o app avisa.
+Desfaça um ajuste na própria página ou todos de uma vez em **Ajustes > Resetar ajustes**. Se você ou outro programa mudou o valor depois, ele é mantido e o app avisa.
 
 Não voltam: arquivos apagados na limpeza, programas desinstalados e drivers trocados. Antes de limpar, confira a lista e tenha uma cópia do que é importante.
 
@@ -291,6 +351,7 @@ A única consulta automática é a de versão nova, uma vez por dia. Ela não le
 | Atualiza ou instala programas | O winget e a Microsoft Store. |
 | Busca capas de jogos | Steam, GOG e Wikipédia, com a sua permissão. |
 | Busca fotos das peças | AMD e Wikimedia Commons, com a sua permissão. |
+| Clica em Ver preço ou Ver no navegador | Uma busca do Google com o nome da peça, no seu navegador. |
 | Instala complementos | O GitHub, o winget e o servidor do pacote. |
 | Testa a rede | O seu roteador e o DNS que o Windows já usa. |
 | Acerta o relógio | O servidor de horário do Windows. |
@@ -356,6 +417,7 @@ O HardSoft Optimizer é gratuito para uso pessoal, em computadores seus ou com a
 | --- | --- | --- |
 | [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) | Temperaturas, tensões, ventoinhas e potência | Incluído, MPL 2.0 |
 | [PawnIO](https://pawnio.eu) | Driver que dá acesso aos sensores | Instalado com o app |
+| [Blender Open Data](https://opendata.blender.org) | Medições de trabalho 3D do comparador | Dados incluídos, CC0 |
 | [Outfit](https://github.com/Outfitio/Outfit-Fonts) | Fonte da interface | Incluída, OFL 1.1 |
 | [RivaTuner Statistics Server](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) | Mostra o overlay | Opcional |
 | [MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards) | Leituras da placa de vídeo no overlay | Opcional |
