@@ -14,6 +14,7 @@
 </p>
 
 <p align="center">
+  <a href="#leve-para-o-computador">Consumo</a> ·
   <a href="#one-click">One-Click</a> ·
   <a href="#comparar-peças-e-planejar-o-upgrade">Comparar peças</a> ·
   <a href="#o-que-ele-faz">O que ele faz</a> ·
@@ -27,6 +28,8 @@
 O HardSoft Optimizer dá uma nota para o seu computador, limpa o que sobra, ajusta o Windows para jogos e para o dia a dia e mostra qual peça vale trocar. É em português, sem conta, sem anúncios e sem telemetria.
 
 Cada ajuste guarda o valor que estava lá antes, confere se a mudança valeu e pode ser desfeito.
+
+**Muito mais leve desde a versão 1.6.2:** na abertura, o app usa cerca de 6 vezes menos processador, e a placa de vídeo gasta bem menos energia. [Veja os números](#leve-para-o-computador).
 
 <p align="center">
   <img src="imagens/abertura.webp" width="100%" alt="Abertura do aplicativo: com um clique, o gabinete em 3D abre, a imagem entra nele e o painel do computador aparece.">
@@ -58,6 +61,24 @@ A tela Início mostra a nota do computador, o uso do processador e da placa de v
 </table>
 
 A busca (Ctrl + K) encontra pelo nome as páginas, os ajustes, os consertos e os programas. O mesmo botão abre e fecha. Quem prefere o visual anterior escolhe **Padrão** em **Configurações**, com as mesmas funções.
+
+## Leve para o computador
+
+Um app de otimização não pode pesar no computador. Por isso, a versão 1.6.2 foi toda dedicada a gastar menos, sem tirar nenhuma função e com a mesma imagem.
+
+| Abertura, com o gabinete 3D parado | Versão 1.6.0 | Versão 1.6.2 |
+| --- | --- | --- |
+| Uso do processador | 161% de um núcleo | **25% de um núcleo** |
+| Consumo da placa de vídeo | 22 W | **13 W** |
+| Velocidade da placa de vídeo | 1864 MHz | **615 MHz** |
+
+<sub>Medido em um computador com monitor de 180 Hz. Sem o app, a placa de vídeo dele gasta cerca de 10 W. Em outros computadores, os números mudam.</sub>
+
+- **Só desenha o que mudou:** ao passar o mouse por botões, cartões e listas, o resto da janela fica como está. O uso do processador cai para cerca da metade.
+- **Animações na medida:** a quantidade de quadros segue o que está se movendo, em vez de usar sempre o máximo do monitor.
+- **Descansa quando você não usa:** perto do relógio ou minimizado, ele para de ler as temperaturas depois de um minuto e meio, se nenhum jogo precisar delas. Ao voltar, a leitura recomeça em poucos segundos.
+- **Abre sem repetir trabalho:** as peças só são lidas de novo quando alguma muda, ou uma vez por semana.
+- **Menos trabalho durante o jogo:** com o overlay ligado e nenhum outro programa de sensores aberto, a procura por um é feita a cada 10 minutos. Antes, era a cada 30 segundos.
 
 ## One-Click
 
@@ -370,6 +391,14 @@ Os detalhes estão nos [Termos de Uso](TERMOS-DE-USO.md).
 <br>
 
 Nenhum ajuste garante isso. O resultado depende do computador e do jogo. Mude uma opção por vez e compare a mesma cena em **Latência em jogos > Medições**.
+
+</details>
+
+<details>
+<summary>O app deixa o computador mais lento ou mais quente?</summary>
+<br>
+
+A parte que mais gasta é a abertura em 3D, e ela ficou muito mais leve na versão 1.6.2. Para ir direto ao painel, que gasta menos ainda, escolha **Painel** em **Configurações > Ao abrir**. Os números estão em [Leve para o computador](#leve-para-o-computador).
 
 </details>
 
